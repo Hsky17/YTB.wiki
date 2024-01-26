@@ -1,5 +1,5 @@
 # Required dependencies 
-* Python
+* Python (latest stable)
 
 ## Pip packages
 **Its recommended you make a venv for your packages** but you can install system wide packages if you want
