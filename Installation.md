@@ -3,9 +3,11 @@
 
 ## Pip packages
 **Its recommended you make a venv for your packages** but you can install system wide packages if you want
+
+(_If using a fish shell use activate.fish_)
 ```bash
-python -m venv
-source venv/bin/activate
+python -m venv /your/path/.venv/
+source /your/path/.venv/bin/activate
 ```
 ```bash
 pip install discord yt-dlp pynacl
